@@ -1,2 +1,3 @@
-# mobile-app
-App for iOS and Android
+# App for iOS and Android
+
+The app link will be published here.
